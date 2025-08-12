@@ -1,0 +1,27 @@
+
+.head{
+    text-align: center;
+    background-image: url('https://tse1.mm.bing.net/th/id/OIP.cQFmht6ZqaIWlllEd9GVbAHaE7?pid=Api&P=0');
+    color: rgb(16, 0, 0);
+    text-align: center;
+    margin-top: 10%;
+    margin-left: 35%;
+    margin-right: 35%;
+    padding: 1%;
+    
+   
+}
+p{
+   text-align: left;
+
+}
+h3{
+    text-align: left;
+    
+}
+button{
+        background-color: orange;
+}           
+h6{
+    margin-top: 5px;
+} 
